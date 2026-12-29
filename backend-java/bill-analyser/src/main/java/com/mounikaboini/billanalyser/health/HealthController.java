@@ -12,7 +12,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/v1/bill/health")
-public class Healthcontroller {
+public class HealthController {
     @Value("${bill.analyser.git.url}")
     private String gitUrl;
 
@@ -24,7 +24,7 @@ public class Healthcontroller {
 
     private final DataSource datasource;
 
-    public Healthcontroller(DataSource datasource) {
+    public HealthController(DataSource datasource) {
         this.datasource = datasource;
     }
 
