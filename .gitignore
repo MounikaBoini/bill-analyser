@@ -1,0 +1,17 @@
+# Environment variables & secrets
+.env
+*.env.local
+
+# Maven build output
+target/
+*.jar
+*.war
+
+# IntelliJ IDEA & VS Code
+.idea/
+*.iml
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
